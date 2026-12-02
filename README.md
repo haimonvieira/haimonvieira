@@ -1,89 +1,55 @@
-# Olá! Sou Haimon, muito bom ter você por aqui!
-Tenho 23 anos, sou um entusiasta da tecnologia, praticamente assisto todos os eventos que se refere a tecnologia no geral, como smartphones, IA, apresentações de chips novos, realidade virtual/mista e muito mais. Incrível, não!?
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/banner-light.svg"><img alt="Haimon Cugler Vieira, desenvolvedor back-end em Registro, SP. Aberto a estágio ou vaga júnior." src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/banner-dark.svg" width="100%"></picture>
 
-Atualmente, estou no 1º semestre de Desenvolvimento de Software Multiplataforma e estou focando bastante nas áreas que senti dificuldade durante o curso. Tenho percebido uma evolução constante no meu aprendizado.
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/stats-light.svg"><img alt="2025: MonitorCNJ no ar, com planos pagos. 4 pessoas no time do Mash, onde sou PM. 41 skills de IA e 10 servidores MCP documentados. 17 projetos no portfólio." src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/stats-dark.svg" width="100%"></picture>
 
-## Hard skills
+<p align="center">
+<a href="https://haimonvieira.vercel.app/assets/curriculo-haimon-cugler-vieira.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-cv-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-cv-light.svg"><img alt="Baixar currículo (PDF)" src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-cv-dark.svg" width="auto"></picture></a>
+<a href="https://haimonvieira.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-portfolio-light.svg"><img alt="Ver portfólio" src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-portfolio-dark.svg" width="auto"></picture></a>
+<a href="https://www.linkedin.com/in/haimonvieira"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-linkedin-light.svg"><img alt="LinkedIn" src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-linkedin-dark.svg" width="auto"></picture></a>
+<a href="mailto:haimoncuglercontato@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-email-light.svg"><img alt="Enviar e-mail" src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-email-dark.svg" width="auto"></picture></a>
+</p>
 
-<div>
-  <h3>Legenda</h2>
-  <ul>
-    <li> <img src="https://img.shields.io/badge/backend-grey?style=for-the-badge"/> </li>
-    <li> <img src="https://img.shields.io/badge/frontend-008F42?style=for-the-badge"/> </li>
-    <li> <img src="https://img.shields.io/badge/banco%20de%20dados-223385?style=for-the-badge"/> </li>
-  </ul> 
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/section-projetos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/section-projetos-light.svg"><img alt="O que eu coloquei no ar" src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/section-projetos-dark.svg" width="100%"></picture>
 
-<br>
+<p align="center">
+<a href="https://monitorcnj.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/card-monitorcnj-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/card-monitorcnj-light.svg"><img alt="MonitorCNJ: avisa advogados sobre publicações do CNJ e do PJe por e-mail e WhatsApp" src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/card-monitorcnj-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/conloq"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/card-mash-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/card-mash-light.svg"><img alt="Mash · Conloq: monitoramento da mosturação para cervejarias artesanais, time de 4, PM e dev" src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/card-mash-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/haimonvieira/agent-toolbox"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/card-agent-toolbox-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/card-agent-toolbox-light.svg"><img alt="Agent Toolbox: 41 skills de IA e 10 servidores MCP documentados" src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/card-agent-toolbox-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/haimonvieira/challenge-forum-hub"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/card-forum-hub-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/card-forum-hub-light.svg"><img alt="Fórum Hub: API REST em Spring Boot com JWT, Swagger e Flyway" src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/card-forum-hub-dark.svg" width="49%"></picture></a>
+</p>
 
-<div align="center">
-  
-  <img src="https://img.shields.io/badge/Java-grey?style=for-the-badge&logo=openjdk&logoColor=orange" alt="Java"/>
-  <img src="https://img.shields.io/badge/javascript-grey?style=for-the-badge&logo=javascript" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/postgresql-223385?style=for-the-badge&logo=postgresql" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/html5-008F42?style=for-the-badge&logo=html5" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/css3-008F42?style=for-the-badge&logo=css3" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/c%20language-grey?style=for-the-badge&logo=c" alt="C Language"/>
-  <img src="https://img.shields.io/badge/mysql-223385?style=for-the-badge&logo=mysql" alt="MySQL"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/section-antes-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/section-antes-light.svg"><img alt="Antes disso" src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/section-antes-dark.svg" width="100%"></picture>
 
-</div>
+- [Voll.med API](https://github.com/haimonvieira/vollmed-api): API de clínica médica em Spring Boot, com testes em JUnit
+- [LiterAlura](https://github.com/haimonvieira/challenge-literalura): consome a API Gutendex e guarda os livros em PostgreSQL
+- [Java com Machine Learning](https://github.com/haimonvieira/machine-learning-senai): KNN, Naive Bayes, PCA e regressão em Java (SENAI, 40h)
 
-## Soft skills
+Os 17 projetos, com filtro por tecnologia, estão no [portfólio](https://haimonvieira.vercel.app/#projetos).
 
--  Resolução de problemas;
--  Proatividade;
--  Boa comunicação;
--  Organização do ambiente;
--  Organização de tempo e;
--  Explicar conceitos complexos de forma básica. 
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/section-stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/section-stack-light.svg"><img alt="Com o que eu trabalho" src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/section-stack-dark.svg" width="100%"></picture>
 
-## Ferramentas e tecnologias
-<div>
-  <br>
-  <img src="https://img.shields.io/badge/git-grey?style=for-the-badge&logo=git" alt="Git" />
-  <img src="https://img.shields.io/badge/spring%20boot-grey?style=for-the-badge&logo=spring-boot" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white" alt="Swagger"/>
-</div>
-<p></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/stack-light.svg"><img alt="Back-end: Node.js, Express, Java, Spring Boot, PHP 8, Python. Banco: MySQL, PostgreSQL, MongoDB, Sequelize, JPA, Flyway. Front-end: JavaScript, TypeScript, Tailwind CSS, EJS, HTML, CSS. Testes e entrega: PHPUnit, Playwright, JUnit, GitHub Actions, Render, Vercel. No dia a dia: Git, Postman, Figma, Claude Code, servidores MCP." src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/stack-dark.svg" width="100%"></picture>
 
-## IDEs
-<div>
-  <img src="https://img.shields.io/badge/Intellij%20Idea-000?logo=intellij-idea&style=for-the-badge" alt="Intellij IDEA"/>
-  <img src="https://img.shields.io/badge/NetBeans IDE-1B6AC6.svg?style=for-the-badge&logo=apache-netbeans-ide&logoColor=white" alt="NetBeans IDE"/>
-  <img src="https://img.shields.io/badge/Vscode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</div>
+<details>
+<summary><b>Trajetória</b></summary>
 
-## Projetos ONE/Alura
+- **2020–2022**: planilhas de cálculo tributário em Excel na atividade da família
+- **2023**: primeiros repositórios em HTML, CSS e JavaScript
+- **2024**: ONE (Oracle + Alura) em Java e Spring Boot; curso de Java com ML no SENAI
+- **2025**: entrada no DSM da Fatec; MonitorCNJ vai ao ar
+- **2026**: PM na Conloq, liderando o Mash
 
-### Challenges
-- [LiterAlura](https://github.com/haimonvieira/challenge-literalura)
-- [Fórum Hub API REST](https://github.com/haimonvieira/challenge-forum-hub)
-- [Conversor de moeda](https://github.com/haimonvieira/conversor-de-moeda)
+</details>
 
-## Meus Projetos
-- [Bitwarden Import](https://github.com/haimonvieira/bitwarden-import)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/section-contato-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/section-contato-light.svg"><img alt="Vamos conversar" src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/section-contato-dark.svg" width="100%"></picture>
 
-## Projetos de Aperfeiçoamento
--  [Java com Machine Learning](https://github.com/haimonvieira/machine-learning-senai)
+Procuro estágio ou vaga júnior em back-end. O currículo tem formação, cursos e contato completo.
 
-## Experiência
+<p>
+<a href="https://haimonvieira.vercel.app/assets/curriculo-haimon-cugler-vieira.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-cv-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-cv-light.svg"><img alt="Baixar currículo (PDF)" src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-cv-dark.svg" width="auto"></picture></a>
+<a href="https://haimonvieira.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-portfolio-light.svg"><img alt="Ver portfólio" src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-portfolio-dark.svg" width="auto"></picture></a>
+<a href="https://www.linkedin.com/in/haimonvieira"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-linkedin-light.svg"><img alt="LinkedIn" src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-linkedin-dark.svg" width="auto"></picture></a>
+<a href="mailto:haimoncuglercontato@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-email-light.svg"><img alt="Enviar e-mail" src="https://raw.githubusercontent.com/haimonvieira/haimonvieira/main/assets/btn-email-dark.svg" width="auto"></picture></a>
+</p>
 
-Comecei a aprender Java em 2023, juntamente com a biblioteca Swing para desenvolver sistemas básicos com GUI. Desde então, utilizei JDBC para conectar aos bancos de dados.
-
-## Entre em contato comigo:
-
-<div>
-  <a href = "mailto:haimoncuglercontato@gmail.com"><img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/haimonvieira" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-</div>
-
-## Foco principal
-
-Busco um estágio ou uma posição como desenvolvedor júnior, com o objetivo de me tornar um desenvolvedor fullstack utilizando Java como backend. Tenho disponibilidade de 8 horas por dia.
-
-## Status
-<div align="center">
-  <a href="https://github.com/haimonvieira">
-  <img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=haimonvieira&layout=compact&langs_count=7&theme=github_dark_dimmed"/>
-  <img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api?username=haimonvieira&show_icons=true&theme=github_dark_dimmed&include_all_commits=true&count_private=true"/>
-</div>
+Português nativo · inglês intermediário · espanhol básico
